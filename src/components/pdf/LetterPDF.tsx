@@ -146,9 +146,7 @@ export default function LetterPDF({ form }: LetterPDFProps) {
         <View style={s.divider} />
 
         {/* Date */}
-        <Text style={s.alignRight}>
-          {kota}, {tanggal}
-        </Text>
+        <Text style={s.alignRight}>Klaten, {tanggal}</Text>
 
         {/* Recipient */}
         <View style={{ marginBottom: 12 }}>

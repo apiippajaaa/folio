@@ -12,8 +12,8 @@ export default function LetterPreview({ form }: LetterPreviewProps) {
   const p = PERSONAL_DATA;
   const isID = form.bahasa === "id";
   const tanggal = formatTanggal(form.tanggalSurat, form.bahasa);
-  const kota = form.kotaPerusahaan || (isID ? "[Kota]" : "[City]");
-  const lampiranText = formatLampiran(form.lampiran, form.bahasa);
+  // const kota = form.kotaPerusahaan || (isID ? "[Kota]" : "[City]");
+  // const lampiranText = formatLampiran(form.lampiran, form.bahasa);
 
   const alamatPerusahaan = [
     form.alamatPerusahaan,
@@ -70,9 +70,7 @@ export default function LetterPreview({ form }: LetterPreviewProps) {
 
       {/* Date */}
       <div className="text-right mb-5">
-        <p>
-          {kota}, {tanggal || (isID ? "[Tanggal]" : "[Date]")}
-        </p>
+        <p>Klaten, {tanggal || (isID ? "[Tanggal]" : "[Date]")}</p>
       </div>
 
       {/* Recipient */}
